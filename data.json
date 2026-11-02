@@ -336,41 +336,41 @@
       "nom": "Concepteur Développeur d'Applications",
       "date": "8 novembre 2024",
       "organisme": "ENI école informatique",
-      "lien": "https://onlineuniversity.com/certificates/fullstack"
+      "lien": ""
     },
     {
       "nom": "Technicien Intégrateur Web",
       "date": "26 juillet 2022",
       "organisme": "Buroscope",
-      "lien": "https://onlineuniversity.com/certificates/fullstack"
+      "lien": ""
     }
   ],
   
   "compétences": [
     {
       "nom": "Symfony",
-      "niveau": "Expert",
+      "niveau": "Confirmé",
       "icône": "symfony",
       "catégorie": "Backend",
       "mots_clés": ["PHP Framework", "SSR", "Static Generation", "Backend/Frontend"]
     },
     {
       "nom": "MySQL",
-      "niveau": "Expert",
+      "niveau": "Confirmé",
       "icône": "mysql",
       "catégorie": "Base de données",
       "mots_clés": ["Databases", "SQL", "Data Storage", "Backend"]
     },
     {
       "nom": "Linux",
-      "niveau": "Expert",
+      "niveau": "Confirmé",
       "icône": "linux",
       "catégorie": "Système",
       "mots_clés": ["Command Line", "Shell Scripting", "System Administration", "Networking", "Security"]
     },
     {
       "nom": "Figma",
-      "niveau": "Expert",
+      "niveau": "Confirmé",
       "icône": "figma",
       "catégorie": "Design",
       "mots_clés": ["Design", "UI"]
