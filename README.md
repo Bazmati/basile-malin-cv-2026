@@ -258,7 +258,7 @@ Ce projet est sous licence **MIT** - voir le fichier [LICENSE](LICENSE) pour plu
 
 🌐 Portfolio : [https://bazmati.github.io/basile-malin-cv/](https://bazmati.github.io/basile-malin-cv/)
 
-💼 LinkedIn : [Profil LinkedIn](https://linkedin.com/in/)
+✍️ Blog : [basile-malin.fr](https://basile-malin.fr)
 
 🐙 GitHub : [@Bazmati](https://github.com/Bazmati)
 

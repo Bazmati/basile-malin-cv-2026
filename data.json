@@ -9,7 +9,8 @@
     "email": "basilemalin@gmx.fr",
     "téléphone": "+33 6 88 67 69 46",
     "github": "Bazmati",
-    "site_web": "https://bazmati.github.io/basile-malin-cv-2026/",
+    "site_web": "https://basile-malin.fr",
+    "portfolio": "https://bazmati.github.io/basile-malin-cv-2026/",
     "localisation": "Balazé, Ille-et-Vilaine (35)"
   },
   
@@ -538,6 +539,18 @@
       ]
     },
     {
+      "nom": "Blog — basile-malin.fr (générateur statique PHP pur)",
+      "description": "Mon blog technique, généré par mon propre générateur statique en PHP pur sans dépendance : Markdown, conversion WebP, sitemap, RSS, JSON-LD. Auto-hébergé sur mon serveur Proxmox.",
+      "technos": ["PHP", "nginx", "Proxmox VE", "Markdown"],
+      "lien": "https://basile-malin.fr",
+      "github": "https://github.com/Bazmati/blog-statique-php",
+      "actif": true,
+      "réalisations": [
+        "Générateur maison sans framework ni dépendance",
+        "Auto-hébergé : Proxmox VE, conteneurs LXC, nginx, HTTPS"
+      ]
+    },
+    {
       "nom": "Portfolio / CV en ligne",
       "description": "Site CV responsive généré à partir d'un fichier de données (data.json) — ce site même.",
       "technos": ["JavaScript", "HTML", "CSS"],
@@ -563,6 +576,7 @@
   
   "réseaux_sociaux": {
     "github": "https://github.com/Bazmati",
-    "portfolio": "https://bazmati.github.io/basile-malin-cv-2026/"
+    "portfolio": "https://bazmati.github.io/basile-malin-cv-2026/",
+    "blog": "https://basile-malin.fr"
   }
 }
