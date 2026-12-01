@@ -1,7 +1,7 @@
 {
   "nom": "Basile Malin",
-  "poste": "Concepteur-Développeur d'Applications — Administration & support en second temps",
-  "résumé": "Concepteur-développeur d'applications (ENI 2022-2024), je construis des applications web complètes avec Symfony/PHP 8 et PostgreSQL — de la conception à la mise en production. Habitué à administrer ma propre infrastructure (serveur Ubuntu, nginx, Docker, Proxmox VE), je maîtrise l'ensemble de la chaîne dev → déploiement. Après 12 ans de maintenance industrielle, j'apporte au développement une culture du concret : du code qui marche, pour de vrais utilisateurs, avec un vrai terrain en support N1/N2 quand il le faut.",
+  "poste": "Développeur PHP/Symfony — Full-stack · Application en production",
+  "résumé": "Développeur full-stack, je conçois des applications complètes — de l'UML à la mise en production. GéoMonkey, plateforme Symfony 8 pour associations, est en production sur www.geomonkey.fr : 433 tests automatisés, intégration continue GitHub Actions, serveurs auto-hébergés que j'administre (Ubuntu, nginx, Docker, Proxmox VE). J'ai développé 2 ans en entreprise (Hydiac, Rennes) sur des applications web et mobiles. Après 12 ans de maintenance industrielle, j'apporte la culture du concret : diagnostic, rigueur des procédures, proximité avec les utilisateurs.",
 
   "couleur_primaire": "#1e40af",
   
@@ -16,28 +16,11 @@
   
   "expériences": [
     {
-      "titre": "Charpentier",
-      "poste": "Charpentier",
-      "entreprise": "EI ORRIERE DAMIEN",
-      "date": "Mars 2025 - Mai 2026",
-      "type_contrat": "CDD",
-      "lieu": "Saint-M'Hervé, France (Sur site)",
-      "description": "Contrat à durée déterminée",
-      "responsabilités": [
-        "Montage de charpente agricole"
-      ],
-      "compétences": [
-        "Techniques de construction et d'assemblage : réaliser l'assemblage, le montage et le levage des structures bois (charpentes, ossatures, poutres) en respectant les techniques traditionnelles et industrielles",
-        "Lecture de plans et schémas : interpréter les plans d'exécution, les schémas de montage et les notices techniques",
-        "Travail en équipe et communication : collaborer avec différents corps de métier"
-      ]
-    },
-    {
-      "titre": "Concepteur Développeur d'Applications",
-      "poste": "Concepteur Développeur d'Applications",
+      "titre": "Développeur d'applications web et mobiles",
+      "poste": "Développeur d'applications web et mobiles",
       "entreprise": "SARL Hydiac",
       "date": "Novembre 2022 - Novembre 2024",
-      "type_contrat": "Apprentissage (Alternance)",
+      "type_contrat": "Alternance (contrat d'apprentissage)",
       "lieu": "Rennes, France (Sur site)",
       "description": "Développement d'applications web et mobiles pour l'entreprise et ses clients.",
       "responsabilités": [
@@ -51,6 +34,18 @@
         "'Hydiachronos' : Application de gestion des opérations de nettoyage pour les collectivités"
       ],
       "technos": ["Symfony", "Bootstrap", "Tailwind", "JavaScript", "MySQL", "AndroidStudio", "Swift", "Symfony Ux", "GitHub", "UML"]
+    },
+    {
+      "titre": "Charpentier",
+      "poste": "Charpentier",
+      "entreprise": "EI ORRIERE DAMIEN",
+      "date": "Mars 2025 - Mai 2026",
+      "type_contrat": "CDD",
+      "lieu": "Saint-M'Hervé, France (Sur site)",
+      "description": "Activité temporaire, en parallèle du développement et de la mise en production de GéoMonkey (serveurs auto-hébergés, www.geomonkey.fr).",
+      "responsabilités": [
+        "Montage de charpente agricole"
+      ]
     },
     {
       "titre": "Développeur Junior",
@@ -73,167 +68,25 @@
       "technos": ["PHP", "MySQL", "Bootstrap", "Git"]
     },
     {
-      "titre": "Technicien de Maintenance Industrielle",
+      "titre": "Technicien de Maintenance Industrielle / Électromécanicien / Soudeur",
       "poste": "Technicien de Maintenance Industrielle",
-      "entreprise": "Carrières des Lacs",
-      "date": "Décembre 2019 - Décembre 2020",
-      "type_contrat": "CDI",
-      "lieu": "Saint-Aubin-des-Landes, France (Sur site)",
-      "description": "Maintenance préventive et corrective des installations industrielles dans une carrière spécialisée dans l'extraction de gravières et sablières.",
+      "entreprise": "Carrières des Lacs, Pigeon Carrières, Matavicol, Cooper Standard (Suire et Associés), Gévelot Extrusion, Secmair, Kwizda France",
+      "date": "2008 - 2020",
+      "type_contrat": "CDI / Prestataire",
+      "lieu": "Bassin vitréen / Laval, France (Sur site)",
+      "description": "12 ans de terrain : agroalimentaire, bio-chimie, automobile, carrières et engins de TP. Diagnostic et réparation des pannes mécaniques, électriques et hydrauliques, mise en conformité sécurité, maintenance préventive, astreintes, soudure. Le socle du dépannage méthodique : comprendre la panne, dépanner, documenter.",
       "responsabilités": [
         "Diagnostic et réparation des pannes mécaniques, électriques et hydrauliques",
         "Mise en conformité des équipements selon les normes de sécurité",
-        "Collaboration avec les équipes pour assurer la disponibilité des moyens de production"
+        "Rédaction des procédures de maintenance et plan de maintenance préventive"
       ],
       "compétences": [
         "Mécanique industrielle",
         "Électricité industrielle",
         "Hydraulique",
-        "Maintenance préventive"
-      ]
-    },
-    {
-      "titre": "Technicien de Maintenance Industrielle",
-      "poste": "Technicien de Maintenance Industrielle",
-      "entreprise": "SAS Pigeon Carrières",
-      "date": "Septembre 2018 - Décembre 2019",
-      "type_contrat": "CDI",
-      "lieu": "Argentré-du-Plessis, France (Sur site)",
-      "description": "Entretien et maintenance des installations fixes et mobiles ainsi que des engins de travaux publics.",
-      "responsabilités": [
-        "Diagnostic et réparation des pannes mécaniques et électriques",
-        "Suivi des dossiers techniques et mise en conformité des équipements"
-      ],
-      "compétences": [
-        "Mécanique industrielle",
-        "Électricité industrielle",
-        "Hydraulique"
-      ]
-    },
-    {
-      "titre": "Électrotechnicien",
-      "poste": "Électrotechnicien",
-      "entreprise": "Matavicol",
-      "date": "Octobre 2017 - Mars 2018",
-      "type_contrat": "CDI",
-      "lieu": "Argentré-du-Plessis, France (Itinérant)",
-      "description": "Monteur poseur de réseaux électriques et technicien de maintenance industrielle pour l'entreprise Matavicol, spécialisée dans les travaux d'électricité et de maintenance de voliaire industrielle.",
-      "responsabilités": [
-        "Montage des équipements électriques permettant le fonctionnement automatisé des volières"
-      ],
-      "compétences": [
-        "Électrotechnicien",
-        "Mécanique industrielle"
-      ]
-    },
-    {
-      "titre": "Prestataire de service en Maintenance Industrielle",
-      "poste": "Prestataire de service (Métallier Soudeur)",
-      "entreprise": "SARL Suire et Associés (Cooper Standard France)",
-      "date": "Octobre 2011 - Octobre 2017",
-      "type_contrat": "Prestataire",
-      "lieu": "Vitré, France (Sur site)",
-      "description": "Prestataire de service en tant que métallier soudeur pour l'entreprise Cooper Standard France, spécialisée dans la fabrication de pièces automobiles.",
-      "responsabilités": [
-        "Entretien des équipements industriels dans différents environnements",
-        "Collaboration avec les équipes pour optimiser les processus de production"
-      ],
-      "compétences": [
+        "Maintenance préventive",
         "Soudure industrielle",
-        "Mécanique industrielle",
         "Amélioration continue"
-      ]
-    },
-    {
-      "titre": "Technicien de Maintenance Industrielle",
-      "poste": "Technicien de Maintenance Industrielle",
-      "entreprise": "Gévelot Extrusion",
-      "date": "Avril 2011 - Octobre 2011",
-      "type_contrat": "CDI",
-      "lieu": "Laval, France (Sur site)",
-      "description": "Électromécanicien pour l'entreprise Gévelot Extrusion, spécialisée dans la fabrication de pignonnerie pour l'industrie automobile.",
-      "responsabilités": [
-        "Entretien des équipements industriels",
-        "Collaboration avec les équipes pour optimiser les processus de production"
-      ],
-      "compétences": [
-        "Soudure industrielle",
-        "Mécanique industrielle",
-        "Électrotechnicien",
-        "Amélioration continue"
-      ]
-    },
-    {
-      "titre": "Technicien de Maintenance Industrielle",
-      "poste": "Technicien de Maintenance Industrielle",
-      "entreprise": "Secmair",
-      "date": "Février 2011 - Avril 2011",
-      "type_contrat": "CDI",
-      "lieu": "Laval, France (Sur site)",
-      "description": "Électromécanicien pour l'entreprise spécialisée dans l'industrie.",
-      "responsabilités": [
-        "Entretien des équipements industriels",
-        "Collaboration avec les équipes pour optimiser les processus de production"
-      ],
-      "compétences": [
-        "Soudure industrielle",
-        "Mécanique industrielle",
-        "Électrotechnicien",
-        "Amélioration continue"
-      ]
-    },
-    {
-      "titre": "Technicien de Maintenance Industrielle",
-      "poste": "Technicien de Maintenance Industrielle",
-      "entreprise": "Kwizda France",
-      "date": "Juin 2010 - Novembre 2010",
-      "type_contrat": "CDI",
-      "lieu": "Val d'Izé, France (Sur site)",
-      "description": "Électromécanicien pour l'entreprise Kwizda France, spécialisée dans la fabrication de produits phytosanitaires.",
-      "responsabilités": [
-        "Entretien des équipements industriels",
-        "Collaboration avec les équipes pour optimiser les processus de production",
-        "Mise en place du plan de maintenance préventive",
-        "Rédaction des procédures de maintenance et process de conduite des lignes de production"
-      ],
-      "compétences": [
-        "Soudure industrielle",
-        "Mécanique industrielle",
-        "Électrotechnicien",
-        "Amélioration continue"
-      ]
-    },
-    {
-      "titre": "Technicien de Maintenance Industrielle",
-      "poste": "Technicien de Maintenance Industrielle",
-      "entreprise": "Gatines Viandes",
-      "date": "2010",
-      "type_contrat": "CDI",
-      "lieu": "La Guerche de Bretagne, France (Sur site)",
-      "description": "Électromécanicien pour l'entreprise Gatines Viandes, spécialisée dans la fabrication de produits carnés.",
-      "responsabilités": [
-        "Entretien des équipements industriels",
-        "Collaboration avec les équipes pour optimiser les processus de production"
-      ],
-      "compétences": [
-        "Soudure industrielle",
-        "Mécanique industrielle",
-        "Électrotechnicien",
-        "Amélioration continue"
-      ]
-    },
-    {
-      "titre": "Manutentionnaire et Agent de fabrication",
-      "poste": "Manutentionnaire et Agent de fabrication",
-      "entreprise": "Intérim",
-      "date": "2007 - 2008",
-      "type_contrat": "Intérim",
-      "lieu": "Pays de Vitré, France (Sur site)",
-      "description": "Manutentionnaire et agent de fabrication pour différentes entreprises de la région de Vitré.",
-      "compétences": [
-        "Travail en équipe",
-        "Respect des consignes de sécurité",
-        "Techniques de production et de manutention"
       ]
     }
   ],
@@ -288,25 +141,6 @@
         "Maintenance préventive et corrective",
         "Automatismes"
       ]
-    },
-    {
-      "diplôme": "Bac Professionnel - Maintenance des Systèmes Mécaniques et Automatisés",
-      "école": "Lycée Jean Jaurès",
-      "lieu": "Rennes",
-      "date": "Septembre 2003 - Juin 2004",
-      "cours": [
-        "Technologies mécaniques : Étude des systèmes mécaniques et automatisés, diagnostic et maintenance",
-        "Électrotechnique : Formation en électricité appliquée aux systèmes industriels"
-      ]
-    },
-    {
-      "diplôme": "BEP/CAP - Électrotechnique",
-      "école": "Lycée Professionnel La Champagne",
-      "lieu": "Vitré",
-      "date": "Septembre 2001 - Juin 2003",
-      "cours": [
-        "Bases en électrotechnique : Installation et maintenance des systèmes électriques"
-      ]
     }
   ],
   
@@ -334,6 +168,20 @@
       "mots_clés": ["PHP Framework", "SSR", "Static Generation", "Backend/Frontend"]
     },
     {
+      "nom": "PHP 8",
+      "niveau": "Confirmé",
+      "icône": "php",
+      "catégorie": "Backend",
+      "mots_clés": ["Web Development", "Backend", "php", "Server"]
+    },
+    {
+      "nom": "PostgreSQL",
+      "niveau": "Confirmé",
+      "icône": "postgresql",
+      "catégorie": "Base de données",
+      "mots_clés": ["Databases", "SQL", "Data Storage", "Backend"]
+    },
+    {
       "nom": "MySQL",
       "niveau": "Confirmé",
       "icône": "mysql",
@@ -346,6 +194,20 @@
       "icône": "linux",
       "catégorie": "Système",
       "mots_clés": ["Command Line", "Shell Scripting", "System Administration", "Networking", "Security"]
+    },
+    {
+      "nom": "Docker",
+      "niveau": "Confirmé",
+      "icône": "docker",
+      "catégorie": "Système",
+      "mots_clés": ["Containerization", "DevOps", "Deployment"]
+    },
+    {
+      "nom": "Nginx",
+      "niveau": "Confirmé",
+      "icône": "nginx",
+      "catégorie": "Système",
+      "mots_clés": ["Web Server", "Reverse Proxy", "HTTPS"]
     },
     {
       "nom": "Figma",
@@ -366,7 +228,7 @@
       "niveau": "Intermédiaire",
       "icône": "github",
       "catégorie": "Versioning",
-      "mots_clés": ["Version Control", "Collaboration", "Source Code", "Git"]
+      "mots_clés": ["Version Control", "Collaboration", "Source Code", "Git", "CI/CD"]
     },
     {
       "nom": "GitLab",
@@ -388,13 +250,6 @@
       "icône": "nodejs",
       "catégorie": "Backend",
       "mots_clés": ["Web Development", "Backend", "JavaScript", "Server"]
-    },
-    {
-      "nom": "Php",
-      "niveau": "Intermédiaire",
-      "icône": "php",
-      "catégorie": "Backend",
-      "mots_clés": ["Web Development", "Backend", "php", "Server"]
     },
     {
       "nom": "JavaScript",
@@ -481,9 +336,9 @@
   
   "associations": [
     {
-      "nom": "Géomonkey",
+      "nom": "GéoMonkey",
       "poste": "Secrétaire",
-      "description": "Géomonkey a pour objet l’organisation d’événements culturels, artisanaux et amicaux, notamment des festivals, concerts, animations culturelles, ainsi que toute activité visant à promouvoir la culture et les échanges artistiques",
+      "description": "GéoMonkey a pour objet l'organisation d'événements culturels, artisanaux et amicaux, notamment des festivals, concerts, animations culturelles, ainsi que toute activité visant à promouvoir la culture et les échanges artistiques",
       "date": "Janvier 2026 - présent",
       "lien": "https://www.geomonkey.fr/",
       "logo": "https://cdn.simpleicons.org/github/white"
@@ -491,6 +346,31 @@
   ],
   
   "projets": [
+    {
+      "nom": "GéoMonkey — Plateforme web pour associations (en production)",
+      "description": "Application complète pour associations : adhérents, adhésions en ligne (Stripe + webhooks signés), événements et participants, galerie photos (WebP), rôles et permissions (Voters), RGPD, PWA bilingue FR/EN. 433 tests automatisés, intégration continue GitHub Actions (badge vert). En production sur www.geomonkey.fr, serveurs auto-hébergés.",
+      "technos": ["Symfony 8", "PHP 8.4", "PostgreSQL", "Bootstrap", "Stripe", "Docker", "CI/CD"],
+      "lien": "https://www.geomonkey.fr/",
+      "github": "https://github.com/Bazmati/geomonkey-master",
+      "actif": true,
+      "réalisations": [
+        "Site public et back-office complet, open source (MIT)",
+        "433 tests automatisés, intégration continue GitHub Actions",
+        "Auto-hébergé : Proxmox VE, VM Ubuntu, Nginx, HTTPS"
+      ]
+    },
+    {
+      "nom": "Blog — basile-malin.fr (générateur statique PHP pur)",
+      "description": "Mon blog technique, généré par mon propre générateur statique en PHP pur sans dépendance : Markdown, conversion WebP, sitemap, RSS, JSON-LD. Auto-hébergé sur mon serveur Proxmox.",
+      "technos": ["PHP", "nginx", "Proxmox VE", "Markdown"],
+      "lien": "https://basile-malin.fr",
+      "github": "https://github.com/Bazmati/blog-statique-php",
+      "actif": true,
+      "réalisations": [
+        "Générateur maison sans framework ni dépendance",
+        "Auto-hébergé : Proxmox VE, conteneurs LXC, nginx, HTTPS"
+      ]
+    },
     {
       "nom": "Admin Procedures — Procédures d'administration systèmes & réseaux",
       "description": "Procédures d'exploitation et de dépannage d'une infrastructure virtualisée : Proxmox VE, Hyper-V, Active Directory, DNS/DHCP, avec scripts PowerShell et Bash prêts à l'emploi.",
@@ -501,18 +381,6 @@
       "réalisations": [
         "Procédures complètes : installation, exploitation, dépannage (symptôme → diagnostic → action)",
         "Scripts d'administration : inventaire AD, création en masse de comptes, sauvegarde de configuration Proxmox"
-      ]
-    },
-    {
-      "nom": "Géomonkey — Plateforme web pour associations",
-      "description": "Application complète pour associations, développée pour l'association Géomonkey : adhérents, adhésions en ligne (Stripe + webhook), événements et participants, galerie photos (imports WebP en 3 tailles), rôles et permissions, conformité RGPD. En production sur mon serveur.",
-      "technos": ["Symfony 8", "PHP 8.4", "PostgreSQL", "Bootstrap", "Stripe", "Docker"],
-      "lien": "https://www.geomonkey.fr/",
-      "github": "https://github.com/Bazmati/geomonkey-master",
-      "actif": true,
-      "réalisations": [
-        "Site public et back-office complet, open source (MIT)",
-        "Auto-hébergé : Proxmox VE, VM Ubuntu, Nginx, HTTPS"
       ]
     },
     {
@@ -536,18 +404,6 @@
       "réalisations": [
         "Backend PHP + MySQL, dashboard de visualisation",
         "Développé en autonomie lors du stage chez AvousLeWeb"
-      ]
-    },
-    {
-      "nom": "Blog — basile-malin.fr (générateur statique PHP pur)",
-      "description": "Mon blog technique, généré par mon propre générateur statique en PHP pur sans dépendance : Markdown, conversion WebP, sitemap, RSS, JSON-LD. Auto-hébergé sur mon serveur Proxmox.",
-      "technos": ["PHP", "nginx", "Proxmox VE", "Markdown"],
-      "lien": "https://basile-malin.fr",
-      "github": "https://github.com/Bazmati/blog-statique-php",
-      "actif": true,
-      "réalisations": [
-        "Générateur maison sans framework ni dépendance",
-        "Auto-hébergé : Proxmox VE, conteneurs LXC, nginx, HTTPS"
       ]
     },
     {
